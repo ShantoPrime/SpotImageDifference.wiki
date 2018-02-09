@@ -1,1 +1,1 @@
-Welcome to the SpotImageDifference wiki!
+# Welcome to the SpotImageDifference wiki!
